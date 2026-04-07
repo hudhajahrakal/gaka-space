@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serverless Computing - Gaka.space</title>
+  <meta name="description" content="Introduction to serverless computing (FaaS) and its potential for energy-efficient computing.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="logo.svg" alt="Gaka.space Logo">
+        <span>gaka.space</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="virtual.html" class="active">Virtual Computing</a></li>
+          <li><a href="energy.html">Energy from Nature</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle">🌓</button>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 2rem 1rem; max-width: 800px;">
+    <nav class="mb-4" style="font-size: 0.875rem;">
+      <a href="virtual.html">← Back to Virtual Computing</a>
+    </nav>
+    <article>
+      <h1 style="font-size: 2rem; margin-bottom: 0.5rem;">Serverless Computing: No Servers, No Problem</h1>
+      <p class="article-category category-virtual">Virtual Computing</p>
+      <img src="https://placehold.co/800x400?text=Serverless" alt="Serverless" style="width:100%; height:auto; border-radius:0.5rem; margin: 1rem 0;">
+
+      <p>Serverless computing, often referred to as Functions-as-a-Service (FaaS), is a cloud computing model where the cloud provider dynamically manages the allocation and provisioning of servers. Developers deploy individual functions that are triggered by events, and they pay only for the compute time consumed during execution.</p>
+
+      <h2 style="margin-top: 1.5rem; font-size: 1.5rem;">Why "Serverless"?</h2>
+      <p>The term is a bit of a misnomer — servers are still involved — but the developer doesn't have to worry about server provisioning, scaling, or maintenance. The cloud provider handles all infrastructure concerns, automatically scaling from zero to thousands of instances in response to demand.</p>
+
+      <h2 style="margin-top: 1.5rem; font-size: 1.5rem;">Energy Efficiency Potential</h2>
+      <p>Because compute resources are allocated on-demand and scale to zero when not in use, serverless can lead to higher overall utilization compared to always-on VMs. This fine-grained scaling could reduce the total energy footprint of cloud workloads. However, the actual environmental impact depends on the provider's energy sources and the efficiency of the underlying infrastructure.</p>
+
+      <p>Sources:</p>
+      <ul>
+        <li><a href="https://aws.amazon.com/lambda/" target="_blank">AWS Lambda</a></li>
+        <li><a href="https://azure.microsoft.com/en-us/services/functions/" target="_blank">Azure Functions</a></li>
+        <li><a href="https://cloud.google.com/functions" target="_blank">Google Cloud Functions</a></li>
+        <li><a href="https://www.cloudflare.com/products/workers/" target="_blank">Cloudflare Workers</a></li>
+      </ul>
+
+      <p style="margin-top: 2rem; color: var(--text-muted); font-size: 0.875rem;">Last updated: April 2026</p>
+    </article>
+  </main>
+
+  <footer class="container" style="padding: 2rem 1rem;">
+    <p>© 2026 Gaka.space. Exploring the synergy of technology and nature.</p>
+    <p class="mt-4">Contact: <a href="contact.html">Get in touch</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
